@@ -7,7 +7,7 @@
 class Hydrate < Formula
   desc "Local-first persistent memory for Claude Code, Codex, Vibe, and MCP"
   homepage "https://gethydrate.dev"
-  version "0.18.0"
+  version "0.18.1"
   # Hydrate is a commercial product distributed as signed binaries
   # under the Hydrate End User Licence Agreement (see LICENSE.txt
   # bundled in the release tarball). The Homebrew `license` field
@@ -17,23 +17,23 @@ class Hydrate < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/getHydrate/hydrate-public/releases/download/v0.18.0/hydrate-v0.18.0-darwin-arm64.tar.gz"
-      sha256 "7eb0a926c3fa6b13e9d5e4f2b62576d151cb9e08cf8a1e4ffb8deae770287947"
+      url "https://github.com/getHydrate/hydrate-public/releases/download/v0.18.1/hydrate-v0.18.1-darwin-arm64.tar.gz"
+      sha256 "ed7a4b44cd3366bbaacc28f9cfd0ec8c375b140583fa04ad00a9aef7e2729ad4"
     end
     on_intel do
-      url "https://github.com/getHydrate/hydrate-public/releases/download/v0.18.0/hydrate-v0.18.0-darwin-amd64.tar.gz"
-      sha256 "3649a350ddeafd769d8da65e3b854ede2ee94eeb8551c56b8153496c7c38af8f"
+      url "https://github.com/getHydrate/hydrate-public/releases/download/v0.18.1/hydrate-v0.18.1-darwin-amd64.tar.gz"
+      sha256 "7b361aff0e743ebd088550aba7be33ca4847a746b48efd74e5602d961d68905f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/getHydrate/hydrate-public/releases/download/v0.18.0/hydrate-v0.18.0-linux-arm64.tar.gz"
-      sha256 "9f7454e26abf481780ad364da3ae330c581dba6def9d8bdde0ea93d94a618a3d"
+      url "https://github.com/getHydrate/hydrate-public/releases/download/v0.18.1/hydrate-v0.18.1-linux-arm64.tar.gz"
+      sha256 "79a298895ae75471461b134acbfdddeb37a5b7c9b8271f0fe69f614fd639f62b"
     end
     on_intel do
-      url "https://github.com/getHydrate/hydrate-public/releases/download/v0.18.0/hydrate-v0.18.0-linux-amd64.tar.gz"
-      sha256 "d9197c0a140901b283e12958b1b9e7d71df4349f0031d2bc319be3565a47211d"
+      url "https://github.com/getHydrate/hydrate-public/releases/download/v0.18.1/hydrate-v0.18.1-linux-amd64.tar.gz"
+      sha256 "f962c2676a78b1f972f20110f3db8da73f66a8077bf9d7385a5c9158f0b1f0dc"
     end
   end
 
